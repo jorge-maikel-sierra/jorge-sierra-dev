@@ -287,10 +287,6 @@
         {
           "label": "Demo",
           "href": "https://horebs-web.vercel.app"
-        },
-        {
-          "label": "Code",
-          "href": "https://github.com/jorge-maikel-sierra/horebs-app"
         }
       ],
       "note": ""
